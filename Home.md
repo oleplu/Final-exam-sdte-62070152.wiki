@@ -7,3 +7,17 @@
 
 ## Author
 62070152 ภูริน ล้อไพฑูรย์ โจทย์ที่ 6
+
+# structure
+
+## Frontend
+
+- Vue.js
+
+## Backend
+
+- Javascript
+
+## DataBase
+
+- Mongodb
