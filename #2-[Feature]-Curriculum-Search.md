@@ -4,3 +4,18 @@
 2. Main Page: ถ้าโหลด Component `Curriculum Search` ไม่สำเร็จ Reload เพื่อเรียก component อีกครั้ง
 
 ![user-flow](https://user-images.githubusercontent.com/56548759/167577776-27f0bb5b-7354-4b67-8879-f0e96dfbcfe4.png)
+
+# UI Flow
+![ui-flow](https://user-images.githubusercontent.com/56548759/167578874-bf0fcf4e-4dc6-4f21-af16-2aa04b964737.png)
+ประกอบไปด้วย 
+1.
+![1](https://user-images.githubusercontent.com/56548759/167579352-f12af6d7-f58b-410c-9941-e179cbf2698b.png)
+
+2.
+![2](https://user-images.githubusercontent.com/56548759/167579368-89e8874d-074c-444d-8fa2-33c91e1d866b.png)
+
+3.
+![3](https://user-images.githubusercontent.com/56548759/167579402-b583a228-af30-469a-b8fb-800aa06f64ac.png)
+
+
+
