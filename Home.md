@@ -17,9 +17,13 @@
 
 - Vue.js
 
+`npm run serve at frontend` for runfrontend
+
 ## Backend
 
 - Javascript
+
+`npm run dev` for run backend
 
 ## DataBase
 
