@@ -6,7 +6,7 @@
 ![user_flow](https://user-images.githubusercontent.com/56548759/167569025-1abc3d56-21bd-46c1-9f8c-d9d99c7f4de9.png)
 
 # UI Flow
-จะประกอบไปด้วย 3 component ใหญ่ๆ
+จะประกอบไปด้วย 3 component ใหญ่ๆ\
 1.`Top Navbar` สีขาวติดกับด้านบนจะเป็นตัวนำทาง
 - มี 3 ขีดที่เมื่อกดออกมาจะเป็น Component `Side Navbar`
 - Logo KMITL ที่กดเพื่อไปหน้าแรก
