@@ -6,7 +6,7 @@
 ![user_flow](https://user-images.githubusercontent.com/56548759/167569025-1abc3d56-21bd-46c1-9f8c-d9d99c7f4de9.png)
 
 # UI Flow
-จะประกอบไปด้วย 3 component ใหญ่ๆ\
+จะประกอบไปด้วย 4 component ใหญ่ๆ\
 1.`Top Navbar` สีขาวติดกับด้านบนจะเป็นตัวนำทาง
 - มี 3 ขีดที่เมื่อกดออกมาจะเป็น Component `Side Navbar`
 - Logo KMITL ที่กดเพื่อไปหน้าแรก
@@ -45,6 +45,3 @@
 | 11 | `Top Navbar` มีการทำงานของสามเหลี่ยมที่ถูกต้อง | เมื่อกดสามเหลี่ยม `Side Navbar` ต้องออกมาในด้านซ้าย กดอีกทีต้องไม่มี `Side Navbar` | [รูปภาพ](https://user-images.githubusercontent.com/56548759/167576025-d19eadf9-40ad-4314-9c4d-ba118360fea6.png) |
 | 12 | `floater` มีความถูกต้อง | อยู่ในจุดล่างสุดของหน้า PAGE เสมอแม้ว่ามีการเพิ่ม feature ใหม่เข้ามา |  |
 # Technical
-## Front-End
-## Back-End
-## Database
